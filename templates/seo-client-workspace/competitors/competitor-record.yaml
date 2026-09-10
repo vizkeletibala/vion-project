@@ -1,0 +1,17 @@
+schema_version: 1
+id: "COMP-001"
+name: "<candidate-name>"
+url_or_entity_reference: "<authorised URL or entity reference>"
+relationship: "search-attention"
+markets_or_queries: []
+evidence_ids: []
+source: "<authorised URL or workspace-relative artifact>"
+observed_at: "YYYY-MM-DDTHH:MM:SSZ"
+collector: "<profile-or-role>"
+confidence: "low"
+limits: "<why this may not represent a business competitor>"
+comparison:
+  observed_strengths: []
+  observed_gaps: []
+  copied_content_prohibited: true
+snapshot_artifacts: []

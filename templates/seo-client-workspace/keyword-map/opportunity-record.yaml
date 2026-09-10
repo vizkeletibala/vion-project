@@ -1,0 +1,65 @@
+schema_version: 1
+id: "OPP-001"
+title: "<query, page, entity issue, or market gap>"
+status: "candidate"
+opportunity_type: "<query|page|entity|technical|local|content|geo|other>"
+intent_cluster: "<intent>"
+markets_locales: []
+affected_pages_or_entities: []
+evidence_ids:
+  - "E-YYYYMMDD-001"
+assessments:
+  demand_intent:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<measured|fact|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  business_value:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<measured|fact|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  current_visibility:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<measured|fact|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  competition:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<measured|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  effort:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  geographic_entity_relevance:
+    band: "<HIGH|MEDIUM|LOW|NOT_APPLICABLE|UNKNOWN>"
+    basis: "<fact|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  existing_authority:
+    band: "<HIGH|MEDIUM|LOW|UNKNOWN>"
+    basis: "<measured|observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+  geo_relevance:
+    band: "<HIGH|MEDIUM|LOW|NOT_APPLICABLE|UNKNOWN>"
+    basis: "<observation|estimate|agent-judgment>"
+    evidence_ids: []
+    confidence: "low"
+    limits: "<limits>"
+priority: "<VERY_HIGH|HIGH|MEDIUM|LOW|WATCH>"
+why_now: "<business fit, achievable route, dependencies, and uncertainty>"
+what_would_change_decision: "<missing evidence or result threshold>"
+dependencies: []
+owner: "<profile-or-role>"
+review_date: "YYYY-MM-DD"

@@ -1,0 +1,57 @@
+schema_version: 1
+client_slug: "<client-slug>"
+record_status: "draft"
+updated_at: "YYYY-MM-DDTHH:MM:SSZ"
+owner: "<profile-or-role>"
+business:
+  legal_or_operating_name:
+    value: "<value>"
+    evidence_ids: []
+    source: "<authorised URL or workspace-relative artifact>"
+    confidence: "low"
+    limits: "<what is not established>"
+  description:
+    value: "<value>"
+    evidence_ids: []
+    source: "<authorised URL or workspace-relative artifact>"
+    confidence: "low"
+    limits: "<what is not established>"
+  primary_entities: []
+objectives:
+  primary: "<objective>"
+  evidence_ids: []
+  limits: "<constraints or uncertainty>"
+conversions:
+  - id: "CONV-001"
+    name: "<conversion>"
+    qualification: "<what counts>"
+    source: "<authorised source or workspace-relative artifact>"
+    confidence: "low"
+    limits: "<tracking or interpretation limits>"
+markets:
+  - id: "MARKET-001"
+    geography: "<geography>"
+    language: "<language-tag>"
+    audience: "<audience>"
+    evidence_ids: []
+    source: "<authorised source or workspace-relative artifact>"
+    confidence: "low"
+    limits: "<market boundary or uncertainty>"
+offerings:
+  - id: "OFFER-001"
+    name: "<offering>"
+    evidence_ids: []
+    source: "<authorised source or workspace-relative artifact>"
+    confidence: "low"
+    limits: "<eligibility, availability, or scope limits>"
+constraints:
+  technical: []
+  legal_or_regulatory: []
+  operational: []
+  claims_or_brand: []
+access:
+  authorised_systems: []
+  excluded_systems: []
+  credential_reference: "<secret-store reference only>"
+  access_limits: "<limits>"
+unresolved_conflicts: []

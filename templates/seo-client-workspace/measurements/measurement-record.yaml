@@ -1,0 +1,18 @@
+measurement_id: M-YYYYMMDD-001
+captured_at: '<ISO-8601>'
+timezone: '<IANA timezone>'
+collector: '<profile-or-role>'
+metric_definition: '<what exactly is counted or sampled>'
+source: '<authorised system/export/observation>'
+scope: '<metric/query/page/entity>'
+collection_method: '<reproducible method>'
+comparison_period: '<or-null>'
+raw_artifact: '<workspace-relative-path-or-authorised-source>'
+metrics: []
+access_gaps: []
+tracking_changes: []
+observed_change: '<fact-or-observation only>'
+interpretation: '<hypothesis; do not imply causation>'
+confounders: []
+limits: '<sampling, access, tracking, or data-quality limitations>'
+next_action: '<or-null>'

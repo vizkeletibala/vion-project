@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ENTITY-001"
+type: "<business|service|location|person|product|brand|other>"
+canonical_label: "<label>"
+attributes:
+  - name: "<attribute>"
+    value: "<value>"
+    evidence_ids: []
+    source: "<authorised URL or workspace-relative artifact>"
+    observed_at: "YYYY-MM-DDTHH:MM:SSZ"
+    confidence: "low"
+    limits: "<limits>"
+relationships:
+  - predicate: "<relationship>"
+    target_entity_id: "ENTITY-002"
+    evidence_ids: []
+conflicts:
+  - attribute: "<attribute>"
+    competing_evidence_ids: []
+    status: "unresolved"
+    resolution_evidence_ids: []
+    notes: "<limits or resolution rationale>"

@@ -1,0 +1,15 @@
+baseline_id: B-YYYYMMDD-001
+captured_at: '<ISO-8601>'
+collector: '<profile-or-role>'
+scope: '<technical | search | entity | local | content | GEO>'
+evidence_ids: []
+source_or_artifact: '<authorised URL or workspace-relative artifact>'
+method: '<reproducible collection method>'
+measured_data: []
+estimates: []
+agent_judgment: '<or-null>'
+confidence: high
+limits: '<what this baseline does not establish>'
+access_gaps: []
+tracking_changes: []
+confounders: []

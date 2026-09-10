@@ -1,0 +1,14 @@
+geo_sample_id: G-YYYYMMDD-001
+query_set_ref: 'geo-query-set.yaml'
+query_id: GQ-001
+availability: 'available | unavailable | not-tested'
+engine: '<only a technically and contractually permitted engine>'
+locale_context: '<language, location, signed-in/out context if relevant>'
+captured_at: '<ISO-8601>'
+business_mentioned: 'yes | no | uncertain'
+approximate_context: '<answer context, not a rank>'
+competitors_mentioned: []
+visible_citations_or_sources: []
+response_variance: '<single sample / repeated samples>'
+capture_artifact: '<permitted workspace-relative artifact>'
+limits: '<variability, access, or comparability limits>'

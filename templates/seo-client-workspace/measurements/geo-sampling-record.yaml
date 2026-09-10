@@ -1,0 +1,15 @@
+geo_sample_id: GS-YYYYMMDD-001
+query_set_ref: '../baseline/geo-query-set.yaml'
+query_id: GQ-001
+engine: '<permitted answer engine>'
+availability: 'available | unavailable | not-tested'
+captured_at: '<ISO-8601>'
+locale_language: '<locale and language>'
+context: '<signed-in/out or other comparable test condition>'
+business_mentioned: 'yes | no | uncertain'
+approximate_answer_context: '<not a rank>'
+visible_citations_or_sources: []
+entities_or_competitors_mentioned: []
+response_variance: '<single/repeated sample notes>'
+capture_artifact: '<permitted workspace-relative artifact>'
+limits: '<variability, access, or comparability limits>'

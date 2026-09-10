@@ -1,0 +1,2 @@
+occurred_at,entry_id,type,actor,related_evidence_ids,related_artifact,summary,correction_or_supersedes
+YYYY-MM-DDTHH:MM:SSZ,H-YYYYMMDD-001,DECISION,<profile-or-role>,E-...,<workspace-relative-path>,<plain-language summary>,

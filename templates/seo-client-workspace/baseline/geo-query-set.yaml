@@ -1,0 +1,12 @@
+query_set_id: GQS-YYYYMMDD-001
+approved_at: '<ISO-8601>'
+approver: '<owner-or-role>'
+scope_reason: '<why answer-engine sampling is material>'
+queries:
+  - query_id: GQ-001
+    query: '<realistic customer question>'
+    intent: '<informational | commercial | local | navigational>'
+    locale_language: '<locale and language>'
+    inclusion_reason: '<business/entity/customer evidence>'
+status: approved
+limits: '<availability and sampling constraints>'

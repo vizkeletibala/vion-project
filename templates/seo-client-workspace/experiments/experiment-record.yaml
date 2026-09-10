@@ -1,0 +1,12 @@
+experiment_id: X-YYYYMMDD-001
+hypothesis: '<testable statement>'
+evidence_ids: []
+intervention: '<approved implementation>'
+expected_signal: '<leading or lagging signal>'
+baseline_ref: '<path>'
+start_date: '<ISO-8601>'
+review_date: '<ISO-8601>'
+status: proposed
+result: '<pending | result evidence>'
+confounders: []
+decision: '<continue, revise, stop, or investigate>'
