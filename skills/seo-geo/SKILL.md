@@ -1,7 +1,7 @@
 ---
 name: seo-geo
 description: Use when sampling answer-engine visibility for SEO content.
-version: 1.0.0
+version: 1.1.0
 author: Hermes Agent
 license: MIT
 metadata:
@@ -18,7 +18,7 @@ GEO evaluates whether an answer engine can discover, accurately represent, and c
 ## When to Use
 - Checking answer-engine visibility for a defined topic, page set, or release.
 - Comparing how factual source content is represented over time.
-- Do not use for prompt injection, attempts to manipulate model instructions, or guarantees of answer placement.
+- ChatGPT, Google AI search experiences/Gemini, Bing/Copilot, Grok, and another answer engine may be included only when materially relevant, technically measurable, and contractually permitted. Record an unavailable engine as unavailable; do not silently substitute one engine for another.
 
 ## Method
 1. Define an approved query set: realistic user questions, target geography/language, engine, date, and expected factual themes. Keep the set versioned; completion means every query has a recorded scope.
