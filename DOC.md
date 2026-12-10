@@ -80,6 +80,19 @@ This file summarizes the changes and setup steps applied to the stack during con
    - Required Vitrial app follow-up is documented in `docs/platform/vitrial-cicd-migration.md`
    - Arena scaffold assumptions to replace include `localhost:5000` registry usage and non-version1 network defaults
 
+16. Added an opt-in Vion Jenkins worker:
+   - Compose service: `vion-build`, profile: `vion-build`
+   - Jenkins node/label: `vion-build`, inbound WebSocket to `http://jenkins:8080/`
+   - Runs as UID/GID 1000:1000 on the existing `internal` network with no published ports or Docker socket
+   - Own `portfolio-agent-work` volume; the controller's writable socket and `jenkins-home` volume are unchanged
+   - Digest-pinned Jenkins/Java 21/Git LFS base, Node.js 22.23.3 and Blender 4.5.14 with SHA-256 checks
+   - Local secret: ignored `.secrets/vion-build.env`
+   - Renamed the worker service, profile, image repository, source folder, and guide to `vion-build`
+   - Registry image: `registry.vion.test:80/vion/vion-build:node22.23.3-blender4.5.14`
+   - Preserved the old local secret file and copied it to the new ignored path if absent
+   - Setup and operator build/push/start commands: `docs/platform/vion-build.md`
+   - This configuration change does not build, start, or restart containers
+
 ## Log Collection Overview
 Logs flow through the stack like this:
 

@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if [ -z "${JENKINS_SECRET:-}" ]; then
+    echo "Missing JENKINS_SECRET: configure .secrets/vion-build.env as described in docs/platform/vion-build.md." >&2
+    exit 64
+fi
+
+exec /usr/local/bin/jenkins-agent "$@"

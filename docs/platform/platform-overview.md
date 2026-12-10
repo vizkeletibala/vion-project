@@ -36,6 +36,7 @@ This docs folder mirrors those decisions in a format that is easier for another 
 | Traefik | Reverse proxy and router | `http://traefik.vion.test` and `http://localhost:8080` |
 | Registry | Docker image registry | `http://registry.vion.test/v2/` and `registry.vion.test:80` |
 | Jenkins | CI/CD server | `http://jenkins.vion.test` and `http://localhost:8081` |
+| vion-build | Optional Node.js/Blender worker without Docker socket | Profile `vion-build`; inbound WebSocket, no published ports; [setup](vion-build.md) |
 | Prometheus | Metrics backend | `http://localhost:9090` |
 | Grafana | Dashboards and logs | `http://grafana.vion.test` and `http://localhost:3000` |
 | Loki | Log backend | internal service `http://loki:3100` |

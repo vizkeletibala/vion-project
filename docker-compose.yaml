@@ -86,6 +86,41 @@ services:
       - edge
       - internal
 
+  vion-build:
+    image: registry.vion.test:80/vion/vion-build:node22.23.3-blender4.5.14
+    build:
+      context: ./platform-stack/vion-build
+    pull_policy: missing
+    platform: linux/amd64
+    profiles:
+      - vion-build
+    restart: unless-stopped
+    init: true
+    user: "1000:1000"
+    working_dir: /home/jenkins/agent
+    # Optional for config validation; the entrypoint rejects an empty secret.
+    env_file:
+      - path: ./.secrets/vion-build.env
+        required: false
+    environment:
+      JENKINS_URL: http://jenkins:8080/
+      JENKINS_AGENT_NAME: vion-build
+      JENKINS_AGENT_WORKDIR: /home/jenkins/agent
+      JENKINS_WEB_SOCKET: "true"
+    volumes:
+      - portfolio-agent-work:/home/jenkins/agent
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    labels:
+      - traefik.enable=false
+      - logging.enabled=true
+      - logging.stack=${STACK_NAME:-vion}
+      - logging.service=vion-build
+    networks:
+      - internal
+
   prometheus:
     image: prom/prometheus:v2.54.1
     restart: unless-stopped
@@ -234,6 +269,7 @@ networks:
 
 volumes:
   jenkins-home:
+  portfolio-agent-work:
   registry-data:
   prometheus-data:
   grafana-data:

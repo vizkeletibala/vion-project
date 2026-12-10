@@ -1,0 +1,5 @@
+# Local credentials for the optional Jenkins Vion build worker.
+/.secrets/vion-build.env
+
+# Keep credentials at the previous path ignored during migration.
+/.secrets/portfolio-build-agent.env

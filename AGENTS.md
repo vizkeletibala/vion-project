@@ -87,6 +87,24 @@ Primary compose file:
    - The running instance stores state in the `grafana-data` volume.
    - Do not assume the compose env values still match the real login.
 
+## Optional Vion Build Worker
+
+- Service `vion-build` is opt-in through Compose profile `vion-build`.
+- Node and label: `vion-build`; use exclusive label matching with one executor.
+- Image source: `platform-stack/vion-build/`; pinned for linux/amd64.
+- Registry image: `registry.vion.test:80/vion/vion-build:node22.23.3-blender4.5.14`.
+- Build/push with `docker compose --profile vion-build build vion-build` and
+  `docker compose --profile vion-build push vion-build`.
+- Preserve the legacy `portfolio-agent-work` workspace volume when renaming services.
+- Setup: `docs/platform/vion-build.md`.
+- Secret belongs only in ignored `.secrets/vion-build.env`.
+- Runs non-root, with its own workspace volume, only on the existing `internal`
+  network, using WebSocket to `http://jenkins:8080/`.
+- No Docker socket, host bind mounts, or controller home volume on the worker.
+- Keep the main `jenkins` controller's writable host Docker socket for existing
+  container-management jobs. Adding this worker does not require changing the
+  controller's executors or restarting it.
+
 ## Current Access Points
 
 - Traefik dashboard: `http://traefik.vion.test` or `http://localhost:8080`

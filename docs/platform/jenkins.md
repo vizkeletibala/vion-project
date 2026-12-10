@@ -23,6 +23,17 @@ The custom image is built locally by Compose during platform startup, then can b
 
 Because Jenkins talks to the host Docker daemon through `/var/run/docker.sock`, helper containers launched from Jenkins jobs should not assume that container-internal paths can be safely bind-mounted with `-v "$PWD":...`. If a pipeline needs to share the Jenkins workspace with a helper container, a shared-volume pattern such as `--volumes-from "$HOSTNAME"` is more reliable.
 
+## Optional Vion Build Node
+
+[Vion worker setup](vion-build.md) documents the separate
+`vion-build` service. It is selected with profile `vion-build`,
+runs as non-root without a Docker socket, and uses the Jenkins label
+`vion-build`. Its Node.js, Git LFS, and Blender tools run directly in the
+worker. Vion jobs using this worker must explicitly select that label.
+
+The controller definition above, including its writable Docker socket mount,
+continues to serve existing Docker/container-management workflows.
+
 ## Why It Exists In This Stack
 
 Jenkins is positioned to:

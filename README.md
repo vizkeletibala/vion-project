@@ -71,6 +71,19 @@ It already includes:
 
 Jenkins state is still persisted in the `jenkins-home` volume, so jobs and configuration survive container recreation.
 
+## Optional Vion Build Worker
+
+A shared non-root Jenkins worker provides Node.js, Git LFS, and Blender without
+Docker socket access. It connects over WebSocket and starts only when the
+`vion-build` profile is selected. The main Jenkins controller retains its
+writable host Docker socket for existing container-management jobs.
+
+Follow [the worker setup guide](docs/platform/vion-build.md) to create
+the `vion-build` node, save its secret in an ignored local env file, and
+build, publish, and start only the worker. Its registry image is
+`registry.vion.test:80/vion/vion-build:node22.23.3-blender4.5.14`.
+No controller restart is required.
+
 ## Grafana Provisioning
 
 Grafana is provisioned from files under:
